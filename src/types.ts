@@ -21,3 +21,19 @@ export interface ProcessedStock {
     scoreOportunidade: number,
     veredito: 'Forte Compra' | 'Aguardar / Neutro' | 'Evitar';
 }
+
+export interface Ativo {
+    id?: number,
+    ticker: string,
+    nome: string,
+    dividendYield: number,
+    precoAtual: number,
+    precoLucro: number,
+    precoValorPatrimonial: number,
+    dividendoAnualPago: number,
+    dividendoMediosPrevistos: number,
+    precoTetoBazin?: number,
+    margemseguranca: number,
+    statusDecisao?: string,
+    scoreOportunidade: number,
+}
